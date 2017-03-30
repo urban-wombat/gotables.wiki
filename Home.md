@@ -1,5 +1,7 @@
 # What Is A GoTable?
 
+_Instructions under construction._ **Please be patient.**
+
 A GoTable is a table of data with the following sections:
 1. A table name in square brackets.
 2. A row of 1 or more column names and data types.
@@ -21,7 +23,7 @@ Here is a simple program that parses the table into a GoTableSet (a set of table
     package main
 
     import (
-        "github.com/gotable"
+        "github.com/urban-wombat/gotable"
         "fmt"
     )
 
